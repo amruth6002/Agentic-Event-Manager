@@ -66,10 +66,12 @@ An autonomous multi-agent system that plans conferences, festivals, and sporting
 
 ### 1. Configure environment variables
 
-git clone https://github.com/akashr-77/gc_tech
+```bash
+git clone https://github.com/amruth6002/Agentic-Event-Manager.git
 cd gc_tech
-
 cp .env.example .env
+```
+
 # Edit .env and fill in your Azure OpenAI credentials and database password
 
 ### 2. Start the stack
